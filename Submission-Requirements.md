@@ -31,3 +31,5 @@
 
 Additional Stuff
 - [ ] Upload Cover Image - In Progress
+  - Minimum: 315x250, Recommended: 630x500
+- [ ] Video or Trailer - Link to YouTube or Vimeo
