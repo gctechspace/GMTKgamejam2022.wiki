@@ -4,8 +4,8 @@
 
 ## Upload Requirements
 - [X] Title - Tower of Dies
-- [ ] Project URL - TBA
-- [X] Short Description - - Navigate the towers with a roll of the dice.
+- [X] Project URL - https://gctechspace.itch.io/tower-of-dies
+- [X] Short Description - Navigate the towers with a roll of the dice.
 - Classification
   - [X] Games - A piece of software you can play
 - [X] Kind of Project - Unity < 5.3
