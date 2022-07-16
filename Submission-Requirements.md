@@ -8,7 +8,7 @@
 - [X] Short Description - Navigate the towers with a roll of the dice.
 - Classification
   - [X] Games - A piece of software you can play
-- [X] Kind of Project - Unity < 5.3
+- [X] Kind of Project - HTML You have a zip or HTML that you will play in the browser
 - [ ]Release Status
   - [ ] Released - Project is complete, but might receive some updates
   - [ ] In development - Project is in active development (or in early access)
