@@ -1,9 +1,9 @@
-![gcts](https://github.com/davidg-oz/GMTKgamejam2022/wiki/img/gcts_logo_shadow.webp)
+![gcts](https://github.com/gctechspace/GMTKgamejam2022/wiki/img/gcts_logo_shadow.webp)
 
 Welcome to the GMTK Game Jam 2022 GCTechSpace
 
-* [Todo List](https://github.com/davidg-oz/GMTKgamejam2022/wiki/ToDo-List)
-* [Submission Requirements](https://github.com/davidg-oz/GMTKgamejam2022/wiki/Submission-Requirements)
-* [Game Overview](https://github.com/davidg-oz/GMTKgamejam2022/wiki/Game-Overview)
-* [Credits](https://github.com/davidg-oz/GMTKgamejam2022/wiki/Credits)
-* [Actors](https://github.com/davidg-oz/GMTKgamejam2022/wiki/Actors)
+* [Todo List](https://github.com/gctechspace/GMTKgamejam2022/wiki/ToDo-List)
+* [Submission Requirements](https://github.com/gctechspace/GMTKgamejam2022/wiki/Submission-Requirements)
+* [Game Overview](https://github.com/gctechspace/GMTKgamejam2022/wiki/Game-Overview)
+* [Credits](https://github.com/gctechspace/GMTKgamejam2022/wiki/Credits)
+* [Actors](https://github.com/gctechspace/GMTKgamejam2022/wiki/Actors)
