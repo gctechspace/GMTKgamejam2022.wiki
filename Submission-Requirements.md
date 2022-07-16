@@ -3,12 +3,9 @@
 * Upload game to [itch.io](https://itch.io/game/new)
 
 ## Upload Requirements
-- [ ] Title
-  - Snake Eyes
+- [X] Title - Tower of Dies
 - [ ] Project URL - TBA
-- [ ] Short Description
-  - <i>Shown when we link to your project. Avoid duplicating your project's title</i>
-  - Roll the dice down the tower
+- [X] Short Description - - Navigate the towers with a roll of the dice.
 - Classification
   - [X] Games - A piece of software you can play
 - [X] Kind of Project - Unity < 5.3
@@ -21,7 +18,7 @@
     - Donate to GC Techspace
 - [ ] Uploads
     - 1GB File Size Limit
-- Details
+- [ ] Details
     - Description - HTML Game Page
 - Genre
   - [X] Puzzle
