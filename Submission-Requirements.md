@@ -2,6 +2,8 @@
 
 * Upload game to [itch.io](https://itch.io/game/new)
 
+[Secret URL to Game](https://gctechspace.itch.io/tower-of-dies?secret=4b6eUARYtb9DkNAsPbEIKZD2us0)
+
 ## Upload Requirements
 - [X] Title - Tower of Dies
 - [X] Project URL - https://gctechspace.itch.io/tower-of-dies
