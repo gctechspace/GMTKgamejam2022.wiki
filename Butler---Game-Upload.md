@@ -15,9 +15,3 @@
 * butler push --userversion=0.2 --fix-permissions TowerOfDies-0.2.zip gctechspace/tower-of-dies:html-universal
 * butler status gctechspace/tower-of-dies:html-universal
 
----
-Notes:
-* We got the Unable to parse Build/Build.framework.js.br! This can happen if build compression was enabled but web server hosting the content was misconfigured to not serve the file with HTTP Response Header "Content-Encoding: br" present. Check browser Console and Devtools Network tab to debug.
-* You need to change the Publising Settings -> Compression to gzip to resolve when publishing the build
-* <b>Still trying to resolve this</b>
-
