@@ -1,6 +1,9 @@
 # Build Game
 - Settings
-  - 
+  - TBA
+    - Compression: gzip
+    - Cache: true
+    - Several others when we work it out
 - Upload to GCTechSpace Google Drive
   - ~/GameJame2022-<version>.zip
 
