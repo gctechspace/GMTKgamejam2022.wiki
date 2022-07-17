@@ -8,7 +8,7 @@
   - ~/GameJame2022-<version>.zip
 
 # Setting up butler
-* [Installing Butler](https://itch.io/docs/butler/installing.html)
+* [Install Butler](https://itch.io/docs/butler/installing.html) for your OS
 * [Login/Authorise](https://itch.io/docs/butler/login.html)
 
 * get latest zip file GCTechSpace Google Drive
