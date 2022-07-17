@@ -1,7 +1,7 @@
 # Submission Rules
 
 * Upload game to [itch.io](https://itch.io/game/new)
-[Public URL to Game](https://gctechspace.itch.io/tower-of-dies) When released
+[Public URL to Game](https://gctechspace.itch.io/tower-of-dies) When released<br>
 [Secret URL to Game](https://gctechspace.itch.io/tower-of-dies?secret=4b6eUARYtb9DkNAsPbEIKZD2us0) Prototype
 
 ## Upload Requirements
