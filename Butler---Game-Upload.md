@@ -7,7 +7,7 @@
 - Upload to GCTechSpace Google Drive
   - ~/GameJame2022-<version>.zip
 
-# Setting up butler
+# Butler Setup <i>Easy way to upload just the changes</i>
 * [Install Butler](https://itch.io/docs/butler/installing.html) for your OS
 * [Login/Authorise](https://itch.io/docs/butler/login.html)
 
