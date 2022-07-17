@@ -15,10 +15,6 @@
 * butler push --userversion=0.2 --fix-permissions TowerOfDies-0.2.zip gctechspace/tower-of-dies:html-universal
 * butler status gctechspace/tower-of-dies:html-universal
 
-# Butler Setup
-* Install Locally
-* Login
-
 ---
 Notes:
 * We got the Unable to parse Build/Build.framework.js.br! This can happen if build compression was enabled but web server hosting the content was misconfigured to not serve the file with HTTP Response Header "Content-Encoding: br" present. Check browser Console and Devtools Network tab to debug.
