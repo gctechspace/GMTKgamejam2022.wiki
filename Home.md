@@ -1,5 +1,7 @@
 ![gcts](https://github.com/gctechspace/GMTKgamejam2022/wiki/img/gcts_logo_shadow.webp)
 
+<img src="https://github.com/gctechspace/GMTKgamejam2022/wiki/img/gcts_logo_shadow.webp" align="right"/>
+
 Welcome to the GMTK Game Jam 2022 GCTechSpace
 
 This is currently in prototype mode so not publicly available. but it will be at this link
