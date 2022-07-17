@@ -2,7 +2,7 @@ Jobs Outstanding
 
 Heath
 - [ ] Tower
-
+- [ ] Builds - Having upload issues with itch.io server
 
 Jerome
 - [X] - Fonts
@@ -13,11 +13,11 @@ Matt
 - [ ] - Health System
 
 David - Paperwork
-- [ ] Wiki
+- [X] Wiki
 - [ ] Menu Page
 - [ ] Game Overview
 - [ ] Story Board
-- [ ] ToDo List
+- [X] ToDo List
 - [ ] Credits
 - [X] Butler Upload
 
