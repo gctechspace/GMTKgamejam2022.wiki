@@ -1,3 +1,9 @@
+# Build Game
+- Settings
+  - 
+- Upload to GCTechSpace Google Drive
+  - ~/GameJame2022-<version>.zip
+
 # Setting up butler
 * [Installing Butler](https://itch.io/docs/butler/installing.html)
 * [Login/Authorise](https://itch.io/docs/butler/login.html)
