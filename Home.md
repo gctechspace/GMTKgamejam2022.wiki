@@ -6,7 +6,7 @@ This is currently in prototype mode so not publicly available.<br>But it will be
 [Tower of Dies](https://gctechspace.itch.io/tower-of-dies)
 
 * [Todo List](https://github.com/gctechspace/GMTKgamejam2022/wiki/ToDo-List)
-* [Submission Requirements](https://github.com/gctechspace/GMTKgamejam2022/wiki/Submission-Requirements) - Must be before 5am Monday Morning
+* [Submission Requirements](https://github.com/gctechspace/GMTKgamejam2022/wiki/Submission-Requirements) - Must be before 5am Monday Morning [At this link](https://itch.io/jam/gmtk-jam-2022)
 * [Game Build and Upload](https://github.com/gctechspace/GMTKgamejam2022/wiki/Butler---Game-Upload)
 * [MetaData](https://github.com/gctechspace/GMTKgamejam2022/wiki/MetaData) - Game Edit
 * [Theme](https://github.com/gctechspace/GMTKgamejam2022/wiki/Theme) - Game Edit
