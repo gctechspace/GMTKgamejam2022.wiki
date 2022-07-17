@@ -2,6 +2,9 @@
 
 Welcome to the GMTK Game Jam 2022 GCTechSpace
 
+This is currently in prototype mode so not publicly available. but it will be at this link
+[Tower of Dies](https://gctechspace.itch.io/tower-of-dies)
+
 * [Todo List](https://github.com/gctechspace/GMTKgamejam2022/wiki/ToDo-List)
 * [Submission Requirements](https://github.com/gctechspace/GMTKgamejam2022/wiki/Submission-Requirements)
 * [Game Build and Upload](https://github.com/gctechspace/GMTKgamejam2022/wiki/Butler---Game-Upload)
