@@ -23,7 +23,7 @@
 - [ ] Details
     - Description - HTML Game Page
 - Genre
-  - [X] Puzzle
+  - [X] Strategy
 - Tags
   - Dice Unity Puzzle 3D
 - App Store Links - N/A
