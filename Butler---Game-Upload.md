@@ -8,7 +8,7 @@
 * [Installing Butler](https://itch.io/docs/butler/installing.html)
 * [Login/Authorise](https://itch.io/docs/butler/login.html)
 
-* get latest zip file
+* get latest zip file GCTechSpace Google Drive
 * butler push --userversion=0.2 --fix-permissions TowerOfDies-0.2.zip gctechspace/tower-of-dies:html-universal
 * butler status gctechspace/tower-of-dies:html-universal
 
