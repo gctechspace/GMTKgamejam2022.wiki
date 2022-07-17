@@ -8,6 +8,7 @@ This is currently in prototype mode so not publicly available. but it will be at
 * [Todo List](https://github.com/gctechspace/GMTKgamejam2022/wiki/ToDo-List)
 * [Submission Requirements](https://github.com/gctechspace/GMTKgamejam2022/wiki/Submission-Requirements)
 * [Game Build and Upload](https://github.com/gctechspace/GMTKgamejam2022/wiki/Butler---Game-Upload)
+* [MetaData](https://github.com/gctechspace/GMTKgamejam2022/wiki/MetaData)
 * [Game Overview](https://github.com/gctechspace/GMTKgamejam2022/wiki/Game-Overview)
 * [Credits](https://github.com/gctechspace/GMTKgamejam2022/wiki/Credits)
 * [Actors](https://github.com/gctechspace/GMTKgamejam2022/wiki/Actors)
